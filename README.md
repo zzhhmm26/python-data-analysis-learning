@@ -1,9 +1,15 @@
+<div align="center">
+
+<img src="docs/assets/project_banner.svg" alt="Python 数据分析学习记录" width="100%">
+
 # Python 数据分析学习记录
 
 ![Python](https://img.shields.io/badge/Python-学习中-3776AB?logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-数组计算-013243?logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-数据处理-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-可视化-11557C)
+
+</div>
 
 这是我跟随 B 站“尚硅谷”相关课程学习 Python 数据分析时留下的练习记录，主要用于保存学习过程、回顾基础语法，并逐步建立从数据读取到分析可视化的完整习惯。
 
@@ -18,6 +24,10 @@
 | Pandas DataFrame | 行列访问、筛选、排序、描述性统计和数据整理 |
 | 数据处理 | CSV/JSON 读取、缺失值查看、删除、填充和日期解析 |
 | Matplotlib / Seaborn | 折线图、基础图表和数据分组后的可视化练习 |
+
+<p align="center">
+  <img src="docs/assets/learning_path.svg" alt="学习路线：NumPy 到 Pandas 再到可视化" width="90%">
+</p>
 
 ## 一点学习成果
 

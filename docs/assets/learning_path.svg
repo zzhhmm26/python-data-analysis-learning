@@ -1,0 +1,20 @@
+<svg width="1000" height="190" viewBox="0 0 1000 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="190" rx="18" fill="#F8FAFC"/>
+  <path d="M180 95H320M500 95H640M820 95H900" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10"/>
+  <path d="M310 86L325 95L310 104M630 86L645 95L630 104M890 86L905 95L890 104" stroke="#64748B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="40" y="42" width="140" height="106" rx="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+    <text x="110" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#92400E">NumPy</text>
+    <text x="110" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#78350F">数组与计算</text>
+  </g>
+  <g>
+    <rect x="360" y="42" width="140" height="106" rx="16" fill="#DBEAFE" stroke="#60A5FA" stroke-width="2"/>
+    <text x="430" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E3A8A">Pandas</text>
+    <text x="430" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#1E40AF">表格与清洗</text>
+  </g>
+  <g>
+    <rect x="680" y="42" width="140" height="106" rx="16" fill="#D1FAE5" stroke="#34D399" stroke-width="2"/>
+    <text x="750" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#065F46">可视化</text>
+    <text x="750" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#047857">Matplotlib / Seaborn</text>
+  </g>
+</svg>
